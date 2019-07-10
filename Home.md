@@ -10,4 +10,13 @@ bestforyouresgistryac.azurecr.io
 
 docker build --rm -f "Dockerfile" -t bestforyouresgistryac.azurecr.io/best-for-you-organics:latest .
 
+bestforyouresgistryac.azurecr.io
 
+bestforyouresgistryac
+
+5BVMc13cMm+/Pe6wW4OA0iDqn1x77Bf7
+
+kNRoiHHqPLuLPQV1Crq=mwtQ4SiAPfvs
+
+
+docker login bestforyouresgistryac.azurecr.io -u bestforyouresgistryac
